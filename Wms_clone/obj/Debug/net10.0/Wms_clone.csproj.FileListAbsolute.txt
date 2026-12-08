@@ -103,7 +103,6 @@ C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.Generated
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.AssemblyInfoInputs.cache
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.AssemblyInfo.cs
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.csproj.CoreCompileInputs.cache
-C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
@@ -122,3 +121,7 @@ C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.pdb
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.genruntimeconfig.cache
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\ref\Wms_clone.dll
 C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.sourcelink.json
+C:\Users\obvin\Desktop\Wms_clone\Wms_clone\bin\Debug\net10.0\Wms_clone_Data.dll
+C:\Users\obvin\Desktop\Wms_clone\Wms_clone\bin\Debug\net10.0\Wms_clone_Data.pdb
+C:\Users\obvin\Desktop\Wms_clone\Wms_clone\bin\Debug\net10.0\ErrorOr.dll
+C:\Users\obvin\Desktop\Wms_clone\Wms_clone\obj\Debug\net10.0\Wms_clone.MvcApplicationPartsAssemblyInfo.cs

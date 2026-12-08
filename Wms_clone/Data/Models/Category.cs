@@ -1,4 +1,6 @@
-﻿using Wms_clone.Data.Models;
+﻿
+
+using Wms_clone.Data.Models;
 
 namespace Wms_clone.DataModel
 {

@@ -8,13 +8,23 @@
     ".NETCoreApp,Version=v10.0": {
       "Wms_clone/1.0.0": {
         "dependencies": {
+          "ErrorOr": "2.1.1",
           "Microsoft.AspNetCore.OpenApi": "10.0.14",
           "Microsoft.EntityFrameworkCore": "10.0.14",
           "Microsoft.EntityFrameworkCore.Design": "10.0.14",
-          "Npgsql.EntityFrameworkCore.PostgreSQL": "10.0.3"
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "10.0.3",
+          "Wms_clone_Data": "1.0.0"
         },
         "runtime": {
           "Wms_clone.dll": {}
+        }
+      },
+      "ErrorOr/2.1.1": {
+        "runtime": {
+          "lib/net10.0/ErrorOr.dll": {
+            "assemblyVersion": "2.1.1.0",
+            "fileVersion": "2.1.1.0"
+          }
         }
       },
       "Humanizer.Core/2.14.1": {
@@ -496,6 +506,14 @@
             "fileVersion": "9.0.24.52809"
           }
         }
+      },
+      "Wms_clone_Data/1.0.0": {
+        "runtime": {
+          "Wms_clone_Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -504,6 +522,13 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "ErrorOr/2.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y/AhvEZ5DjSi993Db1VrnYpK8YpM4o+tonF4f+AtXDzrIHYvbjWJD7fpip+ugSwW8kMw+XXEnMlJM7E0BKJBWA==",
+      "path": "erroror/2.1.1",
+      "hashPath": "erroror.2.1.1.nupkg.sha512"
     },
     "Humanizer.Core/2.14.1": {
       "type": "package",
@@ -686,6 +711,11 @@
       "sha512": "sha512-aRZlojCCGEHDKqh43jaDgaVpYETsgd7Nx4g1zwLKMtv4iTo0627715ajEFNpEEBTgLmvZuv8K0EVxc3sM4NWJA==",
       "path": "system.composition.typedparts/9.0.0",
       "hashPath": "system.composition.typedparts.9.0.0.nupkg.sha512"
+    },
+    "Wms_clone_Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }

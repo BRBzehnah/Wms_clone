@@ -1,0 +1,13 @@
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.AssemblyInfoInputs.cache
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.AssemblyInfo.cs
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.csproj.CoreCompileInputs.cache
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.sourcelink.json
+C:\Users\obvin\Desktop\Wms_clone\DTO\bin\Debug\net10.0\Wms_clone_Data.deps.json
+C:\Users\obvin\Desktop\Wms_clone\DTO\bin\Debug\net10.0\Wms_clone_Data.dll
+C:\Users\obvin\Desktop\Wms_clone\DTO\bin\Debug\net10.0\Wms_clone_Data.pdb
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.dll
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\refint\Wms_clone_Data.dll
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clone_Data.pdb
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\ref\Wms_clone_Data.dll
+C:\Users\obvin\Desktop\Wms_clone\DTO\obj\Debug\net10.0\Wms_clon.A371B112.Up2Date

@@ -18,16 +18,6 @@ namespace Wms_clone.Data
         {
         }
 
-        // Если вы подключаете БД без DI (например, в WPF), раскомментируйте этот метод:
-        /*
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {
-            if (!optionsBuilder.IsConfigured)
-            {
-                optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=wms_db;Username=postgres;Password=your_password");
-            }
-        }
-        */
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

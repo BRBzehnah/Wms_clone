@@ -6,6 +6,8 @@ namespace Wms_clone.Data.Models
     {
         public int Id { get; set; }
         public OperationType Type { get; set; }
+        public int FromCellId { get; set; }
+        public int ToCellId { get; set; }
         public Cell? FromCell { get; set; }
         public Cell? ToCell { get; set; }
         public Product Product { get; set; } = null!;  

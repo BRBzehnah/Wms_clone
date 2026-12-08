@@ -10,6 +10,7 @@ namespace Wms_clone.Data.Models
         public string? Barcode { get; set; }
         public int? Row { get; set; }
         public int? Rack { get; set; }
+        public int ZoneId { get; set; }
         public Zone Zone { get; set; } = null!;
         public List<StockItem> StockItems { get; set; } = new();
         public bool IsBlocked { get; set; }

@@ -2,7 +2,7 @@
 
 namespace Wms_clone.Data.Models
 {
-    public class User
+    public class User : ICommonObject
     {
         public int Id { get; set; }
         public string Name { get; set; } = null!;
