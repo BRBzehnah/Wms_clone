@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Wms_clone_Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba0027c15d475e290ae65dc30e450adef9f0267d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3a353f0a00775e7fff96e0530a5d61e016ca5ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("Wms_clone_Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Wms_clone_Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

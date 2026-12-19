@@ -1,14 +1,9 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Query;
+﻿using Microsoft.EntityFrameworkCore;
 using Wms_clone.Data;
-using Wms_clone.Data.DataModel;
 using Wms_clone.Data.DTO.Cell;
-using Wms_clone.Data.Models;
 using Wms_clone_Data.DataModel.Error;
 using Wms_clone_Data.DTO;
 using Wms_clone_Data.DTO.Cell;
-using static Wms_clone.Mapping;
 
 namespace Wms_clone.Services
 {
@@ -49,6 +44,8 @@ namespace Wms_clone.Services
                                      Id = c.Id,
                                      Name = c.Name
                                  }).FirstOrDefaultAsync(ct);
+                if (res is null)
+                    return new Error(ErrorType.NotFound, $"Сущность с id {id} не найдена в базе данных");
                 return res;
             }
             catch (OperationCanceledException)
@@ -64,8 +61,8 @@ namespace Wms_clone.Services
         {
             try
             {
-                await _dbContext.Cells.AddAsync(Mapping.CellDDtoToCell(cellDto), ct);
-                await _dbContext.SaveChangesAsync();
+                await _dbContext.Cells.AddAsync(Mapping.CellDtoToCell(cellDto), ct);
+                await _dbContext.SaveChangesAsync(ct);
                 return Result.Success();
             }
             catch (OperationCanceledException)
@@ -99,7 +96,7 @@ namespace Wms_clone.Services
                 return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
             }
         }
-        public async Task<Result> Patch(int id, CellPatchDto cellDto, CancellationToken ct)
+        public async Task<Result> Put(int id, CellPatchDto cellDto, CancellationToken ct)
         {
             try
             {
@@ -108,7 +105,7 @@ namespace Wms_clone.Services
                 if (cellModel is null)
                     return new Error(ErrorType.NotFound, $"Ячейка с ID: {id}, не найдена");
 
-                bool zoneExist = await _dbContext.Zones.AsNoTracking().AnyAsync(z => z.Id == cellDto.ZoneId);
+                bool zoneExist = await _dbContext.Zones.AsNoTracking().AnyAsync(z => z.Id == cellDto.ZoneId, ct);
                 if (!zoneExist)
                     return new Error(ErrorType.NotFound, $"Указанная зона с ID: {cellDto.ZoneId} не найдена");
 

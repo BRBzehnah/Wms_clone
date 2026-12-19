@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\obvin\\Desktop\\Wms_clone\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|c:\\users\\obvin\\desktop\\wms_clone\\dto\\dto\\cell\\celldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|solutionrelative:dto\\dto\\cell\\celldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|c:\\users\\obvin\\desktop\\wms_clone\\wms_clone\\services\\cellservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|solutionrelative:wms_clone\\services\\cellservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|c:\\users\\obvin\\desktop\\wms_clone\\wms_clone\\controllers\\cellcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|solutionrelative:wms_clone\\controllers\\cellcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|c:\\users\\obvin\\desktop\\wms_clone\\wms_clone\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|solutionrelative:wms_clone\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|c:\\users\\obvin\\desktop\\wms_clone\\wms_clone\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|solutionrelative:wms_clone\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|c:\\users\\obvin\\desktop\\wms_clone\\dto\\dto\\cell\\cellpatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|solutionrelative:dto\\dto\\cell\\cellpatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|c:\\users\\obvin\\desktop\\wms_clone\\dto\\dto\\cell\\celldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|solutionrelative:dto\\dto\\cell\\celldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|c:\\users\\obvin\\desktop\\wms_clone\\dto\\datamodel\\error\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46A4A57-EBC4-43A9-A516-84DA19307B7F}|DTO\\Wms_clone_Data.csproj|solutionrelative:dto\\datamodel\\error\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{85B23778-5F6A-8E05-F86C-915BAD552AAB}|Wms_clone\\Wms_clone.csproj|c:\\users\\obvin\\desktop\\wms_clone\\wms_clone\\data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,11 +42,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\DTO\\DataModel\\Error\\Result.cs",
+              "RelativeDocumentMoniker": "DTO\\DataModel\\Error\\Result.cs",
+              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\DTO\\DataModel\\Error\\Result.cs*",
+              "RelativeToolTip": "DTO\\DataModel\\Error\\Result.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T11:49:32.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "Wms_clone\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "Wms_clone\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T11:19:23.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CellController.cs",
+              "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Controllers\\CellController.cs",
+              "RelativeDocumentMoniker": "Wms_clone\\Controllers\\CellController.cs",
+              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Controllers\\CellController.cs*",
+              "RelativeToolTip": "Wms_clone\\Controllers\\CellController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:12:02.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "CellPatchDto.cs",
               "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\DTO\\DTO\\Cell\\CellPatchDto.cs",
               "RelativeDocumentMoniker": "DTO\\DTO\\Cell\\CellPatchDto.cs",
@@ -47,12 +98,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "CellDto.cs",
               "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\DTO\\DTO\\Cell\\CellDto.cs",
               "RelativeDocumentMoniker": "DTO\\DTO\\Cell\\CellDto.cs",
-              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\DTO\\DTO\\Cell\\CellDto.cs*",
-              "RelativeToolTip": "DTO\\DTO\\Cell\\CellDto.cs*",
+              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\DTO\\DTO\\Cell\\CellDto.cs",
+              "RelativeToolTip": "DTO\\DTO\\Cell\\CellDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T10:31:45.043Z",
@@ -60,7 +111,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Data\\Models\\Product.cs",
               "RelativeDocumentMoniker": "Wms_clone\\Data\\Models\\Product.cs",
@@ -68,8 +119,7 @@
               "RelativeToolTip": "Wms_clone\\Data\\Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T11:11:37.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-21T11:11:37.118Z"
             },
             {
               "$type": "Document",
@@ -79,20 +129,20 @@
               "RelativeDocumentMoniker": "Wms_clone\\Mapping.cs",
               "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Mapping.cs",
               "RelativeToolTip": "Wms_clone\\Mapping.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAAADQAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwCEAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T12:14:30.676Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "CellService.cs",
               "DocumentMoniker": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Services\\CellService.cs",
               "RelativeDocumentMoniker": "Wms_clone\\Services\\CellService.cs",
-              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Services\\CellService.cs",
-              "RelativeToolTip": "Wms_clone\\Services\\CellService.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAQwHIAAAAvAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\obvin\\Desktop\\Wms_clone\\Wms_clone\\Services\\CellService.cs*",
+              "RelativeToolTip": "Wms_clone\\Services\\CellService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T10:52:14.09Z",
               "EditorCaption": ""

@@ -31,11 +31,10 @@ namespace Wms_clone
                 IsBlocked = cell.IsBlocked,
             };
         }
-        public static Cell CellDDtoToCell(CellDto cellDto)
+        public static Cell CellDtoToCell(CellDto cellDto)
         {
             return new Cell
             {
-                Id = cellDto.Id,
                 Name = cellDto.Name,
                 Description = cellDto.Description,
                 Barcode = cellDto.Barcode,
