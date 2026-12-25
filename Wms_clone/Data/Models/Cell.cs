@@ -13,6 +13,6 @@ namespace Wms_clone.Data.Models
         public int ZoneId { get; set; }
         public Zone Zone { get; set; } = null!;
         public List<StockItem> StockItems { get; set; } = new();
-        public bool IsBlocked { get; set; }
+        public bool IsBlocked { get; set; } = false;
     }
 }

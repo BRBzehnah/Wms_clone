@@ -18,31 +18,25 @@ namespace Wms_clone.Controllers
         }
 
         [HttpGet("ListByZoneId/{zoneId}")]
-        public async Task<IActionResult> GetListByZone(int zoneId, CancellationToken ct)
+        public async Task<IActionResult> GetCellsByZone(int zoneId, CancellationToken ct)
         {
-            return ToIActionResult( await _cellService.GetListByZone(zoneId, ct) );
+            return ToIActionResult( await _cellService.GetCellsByZone(zoneId, ct) );
         }
         [HttpGet("{id}")]
         public async Task<IActionResult> GetById(int id, CancellationToken ct)
         {
             return ToIActionResult(await _cellService.GetById(id, ct));
         }
-
-        // POST api/<ValuesController>
         [HttpPost]
-        public async Task<IActionResult> Post([FromBody] CellDto cellDto, CancellationToken ct)
+        public async Task<IActionResult> Post([FromBody] CellToEdit cellDto, CancellationToken ct)
         {
             return ToIActionResult(await _cellService.Create(cellDto, ct));
         }
-
-        // PUT api/<ValuesController>/5
         [HttpPut("{id}")]
-        public async Task<IActionResult> Put(int id, [FromBody] CellPatchDto cellPatchDto, CancellationToken ct)
+        public async Task<IActionResult> Put(int id, [FromBody] CellToEdit cellPatchDto, CancellationToken ct)
         {
             return ToIActionResult(await _cellService.Put(id, cellPatchDto, ct));
         }
-
-        // DELETE api/<ValuesController>/5
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id, CancellationToken ct)
         {

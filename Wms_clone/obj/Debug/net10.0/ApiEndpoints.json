@@ -1,0 +1,87 @@
+[
+  {
+    "ContainingType": "Wms_clone.Controllers.CellController",
+    "Method": "Post",
+    "RelativePath": "api/Cell",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cellDto",
+        "Type": "Wms_clone_Data.DTO.Cell.CellCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Wms_clone.Controllers.CellController",
+    "Method": "GetById",
+    "RelativePath": "api/Cell/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Wms_clone.Controllers.CellController",
+    "Method": "Put",
+    "RelativePath": "api/Cell/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "cellPatchDto",
+        "Type": "Wms_clone_Data.DTO.Cell.CellPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Wms_clone.Controllers.CellController",
+    "Method": "Delete",
+    "RelativePath": "api/Cell/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Wms_clone.Controllers.CellController",
+    "Method": "GetCellsByZone",
+    "RelativePath": "api/Cell/ListByZoneId/{zoneId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "zoneId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

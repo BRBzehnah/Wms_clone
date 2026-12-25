@@ -6,7 +6,7 @@ namespace Wms_clone.Data.DataModel
 {
     public interface IShortDto
     {
-        public int Id { get; set; }
+        public int Id { get; }
         public string Name { get; set; }
     }
 }

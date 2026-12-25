@@ -168,7 +168,7 @@ namespace Wms_clone.Migrations
                     b.Property<DateTime>("Date")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<int?>("FromCellId")
+                    b.Property<int>("FromCellId")
                         .HasColumnType("integer");
 
                     b.Property<int?>("OrderTaskId")
@@ -180,7 +180,7 @@ namespace Wms_clone.Migrations
                     b.Property<int>("Quantity")
                         .HasColumnType("integer");
 
-                    b.Property<int?>("ToCellId")
+                    b.Property<int>("ToCellId")
                         .HasColumnType("integer");
 
                     b.Property<int>("Type")
@@ -364,7 +364,8 @@ namespace Wms_clone.Migrations
                     b.HasOne("Wms_clone.Data.Models.Cell", "FromCell")
                         .WithMany()
                         .HasForeignKey("FromCellId")
-                        .OnDelete(DeleteBehavior.Restrict);
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
 
                     b.HasOne("Wms_clone.Data.Models.OrderTask", null)
                         .WithMany("Movements")
@@ -379,7 +380,8 @@ namespace Wms_clone.Migrations
                     b.HasOne("Wms_clone.Data.Models.Cell", "ToCell")
                         .WithMany()
                         .HasForeignKey("ToCellId")
-                        .OnDelete(DeleteBehavior.Restrict);
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
 
                     b.Navigation("Author");
 

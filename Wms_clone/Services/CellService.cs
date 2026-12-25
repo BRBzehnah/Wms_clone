@@ -15,7 +15,7 @@ namespace Wms_clone.Services
             _dbContext = dbContext;
         }
 
-        public async Task<Result<List<ShortDtoObject>>> GetListByZone( int zoneId, CancellationToken ct)
+        public async Task<Result<List<ShortDtoObject>>> GetCellsByZone( int zoneId, CancellationToken ct)
         {
             try
             {
@@ -57,7 +57,7 @@ namespace Wms_clone.Services
                 return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
             }
         }
-        public async Task<Result> Create(CellDto cellDto, CancellationToken ct)
+        public async Task<Result> Create(CellToEdit cellDto, CancellationToken ct)
         {
             try
             {
@@ -96,7 +96,7 @@ namespace Wms_clone.Services
                 return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
             }
         }
-        public async Task<Result> Put(int id, CellPatchDto cellDto, CancellationToken ct)
+        public async Task<Result> Put(int id, CellToEdit cellDto, CancellationToken ct)
         {
             try
             {

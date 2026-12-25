@@ -6,7 +6,7 @@ namespace Wms_clone.Controllers
 {
     public abstract class BaseController : ControllerBase
     {
-        private IActionResult ErrorMapper(Error error)
+        private protected IActionResult ErrorMapper(Error error)
         {
             switch (error.Type)
             {
