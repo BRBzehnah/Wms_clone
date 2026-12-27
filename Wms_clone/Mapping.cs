@@ -5,6 +5,7 @@ using Wms_clone.DataModel;
 using Wms_clone_Data.DTO;
 using Wms_clone_Data.DTO.Cell;
 using Wms_clone_Data.DTO.Warehouse;
+using Wms_clone_Data.DTO.Zones;
 
 namespace Wms_clone
 {
@@ -83,6 +84,33 @@ namespace Wms_clone
             warehouse.Area = dto.Area;
         }
         #endregion
+        #region Zone
+        public static ZoneToShow ZoneToDto(Zone zone)
+        {
+            return new ZoneToShow
+            {
+                Id = zone.Id,
+                Name = zone.Name,
+                Description = zone.Description,
+                WarehouseId = zone.Warehouse.Id,
+            };
+        }
+        public static Zone ZoneDtoToZone(ZoneToEdit zone)
+        {
+            return new Zone
+            {
+                Name = zone.Name,
+                Description = zone.Description,
+                WarehouseId = zone.WarehouseId
 
+            };
+        }
+        public static void ApplyUpdate(this Zone zone, ZoneToEdit dto)
+        {
+            zone.Name = dto.Name.Trim();
+            zone.Description = dto.Description?.Trim();
+            zone.WarehouseId = dto.WarehouseId;
+        }
+        #endregion
     }
 }

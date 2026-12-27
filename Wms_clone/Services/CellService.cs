@@ -1,9 +1,11 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using System.Text;
 using Wms_clone.Data;
 using Wms_clone.Data.DTO.Cell;
 using Wms_clone_Data.DataModel.Error;
 using Wms_clone_Data.DTO;
 using Wms_clone_Data.DTO.Cell;
+using Wms_clone_Data.DTO.Zones;
 
 namespace Wms_clone.Services
 {
@@ -13,6 +15,20 @@ namespace Wms_clone.Services
         public CellService(AppDbContext dbContext)
         {
             _dbContext = dbContext;
+        }
+
+        private static Result IsValidToCreate(CellToEdit dto)
+        {
+            StringBuilder builder = new StringBuilder();
+            if (string.IsNullOrWhiteSpace(dto.Name))
+                builder.Append($"Поле {nameof(dto.Name)} не заполнено;");
+            if (dto.ZoneId == 0)
+                builder.Append($"Поле {nameof(dto.ZoneId)} не заполнено;");
+
+            if (string.IsNullOrEmpty(builder.ToString()))
+                return Result.Success();
+
+            return new Error(ErrorType.BadRequest, builder.ToString());
         }
 
         public async Task<Result<List<ShortDtoObject>>> GetCellsByZone( int zoneId, CancellationToken ct)
@@ -59,20 +75,25 @@ namespace Wms_clone.Services
         }
         public async Task<Result> Create(CellToEdit cellDto, CancellationToken ct)
         {
-            try
+            var res = IsValidToCreate(cellDto);
+            if (res.IsSuccess)
             {
-                await _dbContext.Cells.AddAsync(Mapping.CellDtoToCell(cellDto), ct);
-                await _dbContext.SaveChangesAsync(ct);
-                return Result.Success();
+                try
+                {
+                    await _dbContext.Cells.AddAsync(Mapping.CellDtoToCell(cellDto), ct);
+                    await _dbContext.SaveChangesAsync(ct);
+                    return Result.Success();
+                }
+                catch (OperationCanceledException)
+                {
+                    return new Error(ErrorType.CancelledRequest, "Операция отменена пользователем");
+                }
+                catch (Exception ex)
+                {
+                    return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
+                }
             }
-            catch (OperationCanceledException)
-            {
-                return new Error(ErrorType.CancelledRequest, "Операция отменена пользователем");
-            }
-            catch (Exception ex)
-            {
-                return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
-            }
+            return res;
         }
         public async Task<Result> Delete(int id, CancellationToken ct)
         {

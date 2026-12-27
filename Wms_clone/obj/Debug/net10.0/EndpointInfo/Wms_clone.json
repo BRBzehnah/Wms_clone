@@ -89,17 +89,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CellPatchDto"
+                "$ref": "#/components/schemas/CellToEdit"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CellPatchDto"
+                "$ref": "#/components/schemas/CellToEdit"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CellPatchDto"
+                "$ref": "#/components/schemas/CellToEdit"
               }
             }
           },
@@ -146,17 +146,170 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CellCreateDto"
+                "$ref": "#/components/schemas/CellToEdit"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CellCreateDto"
+                "$ref": "#/components/schemas/CellToEdit"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CellCreateDto"
+                "$ref": "#/components/schemas/CellToEdit"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Warehouse/{id}": {
+      "get": {
+        "tags": [
+          "Warehouse"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Warehouse"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WhToEdit"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WhToEdit"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/WhToEdit"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Warehouse"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Warehouse": {
+      "get": {
+        "tags": [
+          "Warehouse"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Warehouse"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WhToEdit"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WhToEdit"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/WhToEdit"
               }
             }
           },
@@ -172,7 +325,7 @@
   },
   "components": {
     "schemas": {
-      "CellCreateDto": {
+      "CellToEdit": {
         "type": "object",
         "properties": {
           "name": {
@@ -219,14 +372,11 @@
           }
         }
       },
-      "CellPatchDto": {
+      "WhToEdit": {
         "type": "object",
         "properties": {
           "name": {
-            "type": [
-              "null",
-              "string"
-            ]
+            "type": "string"
           },
           "description": {
             "type": [
@@ -234,43 +384,13 @@
               "string"
             ]
           },
-          "barcode": {
+          "area": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[eE][+-]?\\d+)?$",
             "type": [
-              "null",
-              "string"
-            ]
-          },
-          "row": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "null",
-              "integer",
+              "number",
               "string"
             ],
-            "format": "int32"
-          },
-          "rack": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "null",
-              "integer",
-              "string"
-            ],
-            "format": "int32"
-          },
-          "zoneId": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
-          },
-          "isBlocked": {
-            "type": [
-              "null",
-              "boolean"
-            ]
+            "format": "double"
           }
         }
       }
@@ -279,6 +399,9 @@
   "tags": [
     {
       "name": "Cell"
+    },
+    {
+      "name": "Warehouse"
     }
   ]
 }

@@ -9,5 +9,6 @@ namespace Wms_clone_Data.DataModel.Error
         NotFound,
         InternalException,
         CancelledRequest,
+        BadRequest,
     }
 }

@@ -1,9 +1,11 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using System.Text;
 using Wms_clone.Data;
 using Wms_clone_Data.DataModel.Error;
 using Wms_clone_Data.DTO;
 using Wms_clone_Data.DTO.Cell;
 using Wms_clone_Data.DTO.Warehouse;
+using Wms_clone_Data.DTO.Zones;
 
 namespace Wms_clone.Services
 {
@@ -13,6 +15,18 @@ namespace Wms_clone.Services
         public WhService(AppDbContext dbContext)
         {
             _dbContext = dbContext;
+        }
+
+        private static Result IsValidToCreate(WhToEdit dto)
+        {
+            StringBuilder builder = new StringBuilder();
+            if (string.IsNullOrWhiteSpace(dto.Name))
+                builder.Append($"Поле {nameof(dto.Name)} не заполнено;");
+
+            if (string.IsNullOrEmpty(builder.ToString()))
+                return Result.Success();
+
+            return new Error(ErrorType.BadRequest, builder.ToString());
         }
 
         public async Task<Result<ShortDtoObject?>> GetById(int id, CancellationToken ct)
@@ -38,13 +52,19 @@ namespace Wms_clone.Services
                 return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
             }
         }
-        public async Task<Result> Create(WhToEdit WhDto, CancellationToken ct)
+        public async Task<Result<List<ShortDtoObject>>> GetAll(CancellationToken ct)
         {
             try
             {
-                await _dbContext.Warehouses.AddAsync(Mapping.WhDtoToWarehouse(WhDto), ct);
-                await _dbContext.SaveChangesAsync(ct);
-                return Result.Success();
+                var res = await _dbContext.Warehouses
+                                 .AsNoTracking().Select(w => new ShortDtoObject
+                                 {
+                                     Id = w.Id,
+                                     Name = w.Name
+                                 }).OrderByDescending(w => w.Name).Take(10).ToListAsync(ct);
+                if (res is null)
+                    return new Error(ErrorType.NotFound, $"Таблица не найдена в базе данных");
+                return res;
             }
             catch (OperationCanceledException)
             {
@@ -54,6 +74,28 @@ namespace Wms_clone.Services
             {
                 return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
             }
+        }
+        public async Task<Result> Create(WhToEdit whDto, CancellationToken ct)
+        {
+            var res = IsValidToCreate(whDto);
+            if (res.IsSuccess)
+            {
+                try
+                {
+                    await _dbContext.Warehouses.AddAsync(Mapping.WhDtoToWarehouse(whDto), ct);
+                    await _dbContext.SaveChangesAsync(ct);
+                    return Result.Success();
+                }
+                catch (OperationCanceledException)
+                {
+                    return new Error(ErrorType.CancelledRequest, "Операция отменена пользователем");
+                }
+                catch (Exception ex)
+                {
+                    return new Error(ErrorType.InternalException, "Ошибка внутреннего сервиса", ex);
+                }
+            }
+            return res;
         }
         public async Task<Result> Delete(int id, CancellationToken ct)
         {

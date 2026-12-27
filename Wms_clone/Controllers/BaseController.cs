@@ -12,6 +12,7 @@ namespace Wms_clone.Controllers
             {
                 case ErrorType.NotFound: return NotFound(error.Message);
                 case ErrorType.InternalException: return Problem(detail: error.Message, statusCode: StatusCodes.Status500InternalServerError);
+                case ErrorType.BadRequest: return BadRequest(error.Message);
 
                 default: return BadRequest();
             }
